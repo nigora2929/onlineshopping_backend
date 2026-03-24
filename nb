@@ -1,0 +1,66 @@
+public class main {
+    public static void main(String[] args) {
+
+    }
+    int counter = 1; //make counter
+
+    Product phone = new
+// we need to create an electronics class
+
+}
+import java.util.HashMap;
+import java.util.Map;
+
+abstract class product { //abstract class
+    private int id;
+    private String title;
+    private double price;
+    protected Map<String, String> categoryMap;
+
+    public product(int id, String title, double price) { //make public product
+        this.id = id;
+        this.title = title;
+        this.price = price;
+        this.categoryMap = new HashMap<> ();
+
+    }
+    public int getId() {
+        return id;
+    }
+    public String getTitle() {
+        return title;
+    }
+    public double getPrice() {
+        return price;
+    }
+    public abstract double calcPrice ();
+
+    public void addCategory(String category, String example) {
+        categoryMap.put(category, example);
+    }
+    public void printCategories() {
+        for (Map.Entry<String, String> entry : categoryMap.entrySet()) {
+
+            System.out.println(entry.getKey() + " - " + entry.getValue());
+        }
+    }
+}
+class GardenItem extends product {
+    public GardenItem(int id, String title, double price) {
+        super(id, title, price);
+    }
+    @Override
+    public double calcPrice() {
+        return getPrice() * 1.05;
+    }
+}
+class GardenItem extends product {
+    public GardenItem(int id, String title, double price) {
+        super(id, title, price);
+    }
+    @Override
+    public double calcPrice() {
+        return getPrice() * 1.05;
+    }
+}
+
